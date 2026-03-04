@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# APK files
+*.apk
+
+# Keystore
+*.jks
+
+# Firebase
+google-services.json
+
+# Logs
+*.log

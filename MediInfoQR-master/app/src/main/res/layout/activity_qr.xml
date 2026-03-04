@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="QR Generator"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- TEXT INPUT -->
+        <EditText
+            android:id="@+id/textInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter medical text info"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/saveTextBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Text"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- FILE UPLOAD -->
+        <Button
+            android:id="@+id/uploadBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload File"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/generateQrBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Generate QR"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/showQrBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Show QR"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- QR IMAGE -->
+        <ImageView
+            android:id="@+id/qrImage"
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+
+        <Button
+            android:id="@+id/myInfoBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Info"/>
+
+        <Button
+            android:id="@+id/logoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"/>
+
+
+    </LinearLayout>
+
+</ScrollView>
